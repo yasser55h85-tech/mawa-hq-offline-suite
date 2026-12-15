@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="14" fill="#070B10"/>
+  <rect x="2.5" y="2.5" width="59" height="59" rx="11.5" stroke="#2DD4BF" stroke-opacity="0.35" stroke-width="2"/>
+  <defs>
+    <linearGradient id="mawaMark" x1="16" y1="20" x2="40" y2="46" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2DD4BF"/>
+      <stop offset="1" stop-color="#38BDF8"/>
+    </linearGradient>
+  </defs>
+  <path d="M16 46V20L28 38L40 20V46" stroke="url(#mawaMark)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="49" cy="24" r="3.2" fill="#2DD4BF"/>
+</svg>

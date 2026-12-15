@@ -1,0 +1,101 @@
+{
+  "id": "/mawa",
+  "name": "MAWA HQ — شركة المهندس AI ياسر هارون للابتكار والحلول الهندسية",
+  "short_name": "MAWA HQ",
+  "description": "المنظومة الهندسية والتشغيلية والإدارية والأمنية لشركة المهندس AI ياسر هارون للابتكار والحلول الهندسية — تعمل كتطبيق مستقل على ويندوز وأندرويد وآيفون.",
+  "theme_color": "#070b10",
+  "background_color": "#070b10",
+  "display": "standalone",
+  "display_override": ["window-controls-overlay", "standalone", "minimal-ui"],
+  "launch_handler": {
+    "client_mode": ["focus-existing", "auto"]
+  },
+  "handle_links": "preferred",
+  "prefer_related_applications": false,
+  "orientation": "any",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "/mawa",
+  "scope": "/mawa",
+  "categories": ["business", "productivity", "utilities"],
+  "screenshots": [
+    {
+      "src": "/mawa-screenshot-wide.jpg",
+      "sizes": "1280x720",
+      "type": "image/jpeg",
+      "form_factor": "wide",
+      "label": "المقر الهندسي والمنظومة التشغيلية لشركة MAWA HQ على سطح المكتب"
+    },
+    {
+      "src": "/mawa-screenshot-soc-wide.jpg",
+      "sizes": "1280x720",
+      "type": "image/jpeg",
+      "form_factor": "wide",
+      "label": "مركز العمليات السيبرانية SOC وسلسلة التدقيق غير القابلة للتعديل WORM"
+    },
+    {
+      "src": "/mawa-screenshot-narrow.jpg",
+      "sizes": "720x1280",
+      "type": "image/jpeg",
+      "form_factor": "narrow",
+      "label": "واجهة الهاتف المستقلة لإدارة المكاتب الـ 18 والأوامر التنفيذية"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "لوحة القيادة والمهام",
+      "short_name": "القيادة",
+      "url": "/mawa?tab=overview",
+      "icons": [{ "src": "/mawa-icon-192.png?v=3", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "المكاتب والمحاكاة الحية",
+      "short_name": "المكاتب",
+      "url": "/mawa?tab=office",
+      "icons": [{ "src": "/mawa-icon-192.png?v=3", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "واجهة عرض الزبائن",
+      "short_name": "الزبائن",
+      "url": "/mawa/clients",
+      "icons": [{ "src": "/mawa-icon-192.png?v=3", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "خزنة الملفات والصور",
+      "short_name": "الخزنة",
+      "url": "/mawa?tab=files",
+      "icons": [{ "src": "/mawa-icon-192.png?v=3", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "سياسة الخصوصية والشروط",
+      "short_name": "الخصوصية",
+      "url": "/mawa/privacy",
+      "icons": [{ "src": "/mawa-icon-192.png?v=3", "sizes": "192x192", "type": "image/png" }]
+    }
+  ],
+  "icons": [
+    {
+      "src": "/mawa-icon.ico?v=3",
+      "sizes": "16x16 32x32 48x48 256x256",
+      "type": "image/x-icon"
+    },
+    {
+      "src": "/mawa-icon-192.png?v=3",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/mawa-icon-512.png?v=3",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/mawa-icon-maskable-512.png?v=3",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
