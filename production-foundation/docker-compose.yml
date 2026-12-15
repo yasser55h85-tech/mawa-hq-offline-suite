@@ -1,0 +1,15 @@
+services:
+  mawa:
+    build: .
+    ports:
+      - "8080:8080"
+    environment:
+      MAWA_DB: /app/data/mawa.db
+      MAWA_HOST: 0.0.0.0
+      MAWA_PORT: "8080"
+      MAWA_HTTPS: "0"
+    volumes:
+      - mawa_data:/app/data
+    restart: unless-stopped
+volumes:
+  mawa_data:

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#07111f"/>
+  <path d="M256 64 421 145v126c0 101-67 163-165 181-98-18-165-80-165-181V145z" fill="#20c6ad"/>
+  <text x="256" y="326" text-anchor="middle" fill="#07111f" font-family="system-ui" font-size="176" font-weight="800">MA</text>
+</svg>

@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#07111f">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" href="/icons/icon-192.svg" type="image/svg+xml">
+  <title>MAWA HQ</title>
+  <style>
+    :root{font-family:system-ui,"Noto Sans Arabic",sans-serif;color:#e8eef7;background:#07111f}
+    body{margin:0}.shell{max-width:1120px;margin:auto;padding:24px}.top{display:flex;justify-content:space-between;align-items:center}
+    .card{background:#101d2e;border:1px solid #263850;border-radius:16px;padding:18px;margin:14px 0}
+    input,select,textarea,button{font:inherit;box-sizing:border-box}input,select,textarea{width:100%;padding:11px;margin:6px 0;border:1px solid #405878;border-radius:8px;background:#091523;color:#fff}
+    button{border:0;border-radius:8px;padding:10px 14px;background:#20c6ad;color:#04120f;font-weight:800;cursor:pointer}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}.danger{background:#ef4444;color:white}.hidden{display:none}
+    table{width:100%;border-collapse:collapse}th,td{padding:9px;border-bottom:1px solid #263850;text-align:right}#installBtn{position:fixed;left:18px;bottom:18px}
+  </style>
+</head>
+<body>
+  <main class="shell">
+    <header class="top"><div><strong>MAWA HQ</strong><div id="company">شركة المهندس AI ياسر هارون للابتكار والحلول الهندسية</div></div><button id="logout" class="danger hidden">خروج</button></header>
+    <section id="setup" class="card hidden">
+      <h1>تهيئة المالك الأولى</h1>
+      <label>الاسم<input id="ownerName" autocomplete="name"></label>
+      <label>البريد<input id="ownerEmail" type="email" autocomplete="username"></label>
+      <label>كلمة مرور لا تقل عن 16 حرفاً<input id="ownerPassword" type="password" autocomplete="new-password"></label>
+      <button id="setupBtn">إنشاء المالك وتسجيل الدخول</button>
+    </section>
+    <section id="login" class="card hidden">
+      <h1>تسجيل الدخول</h1>
+      <label>البريد<input id="loginEmail" type="email" autocomplete="username"></label>
+      <label>كلمة المرور<input id="loginPassword" type="password" autocomplete="current-password"></label>
+      <button id="loginBtn">دخول</button>
+    </section>
+    <section id="app" class="hidden">
+      <div class="grid">
+        <div class="card"><h2>الحساب</h2><div id="me"></div></div>
+        <div class="card"><h2>المهام</h2><div id="taskSummary"></div></div>
+      </div>
+      <div class="card" id="staffCard">
+        <h2>الموظفون</h2>
+        <div class="grid">
+          <label>الاسم<input id="empName"></label><label>البريد<input id="empEmail" type="email"></label>
+          <label>القسم<input id="empDepartment"></label><label>المسمى<input id="empTitle"></label>
+          <label>الدور<select id="empRole"><option value="employee">موظف</option><option value="manager">مدير</option><option value="finance">مالية</option><option value="hr">موارد بشرية</option><option value="quality">جودة</option><option value="auditor">مدقق</option></select></label>
+          <label>كلمة مرور مؤقتة 16 حرفاً<input id="empPassword" type="password"></label>
+        </div>
+        <button id="addEmployee">إضافة الموظف</button><div id="employeeList"></div>
+      </div>
+      <div class="card">
+        <h2>إنشاء مهمة</h2>
+        <label>العنوان<input id="taskTitle"></label><label>الوصف<textarea id="taskDescription"></textarea></label>
+        <label>الأولوية<select id="taskPriority"><option>medium</option><option>low</option><option>high</option><option>critical</option></select></label>
+        <label>المسند إليه<input id="taskAssignee" type="number" placeholder="معرّف المستخدم"></label>
+        <button id="addTask">إضافة المهمة</button>
+      </div>
+      <div class="card" id="auditCard"><h2>سجل التدقيق</h2><div id="audit"></div></div>
+    </section>
+  </main>
+  <button id="installBtn" hidden>تثبيت التطبيق</button>
+  <script src="/app.js"></script>
+</body>
+</html>
